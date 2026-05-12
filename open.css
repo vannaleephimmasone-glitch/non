@@ -1,0 +1,39 @@
+body{
+    height: 100vh;
+    background:linear-gradient(#0008,#000),
+               url(open.jfif) no-repeat center center/cover;
+
+}
+.open{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+}
+.button a{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background-color: #4a342e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.button a:hover{
+    transition: 0.2s;
+    background-color: #6b4c3b;
+    color:yellow
+}
+.a{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background-color: #4a342e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
